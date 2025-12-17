@@ -2,9 +2,9 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from .database import engine, Base
-from .models import models  # ensure models imported for metadata
-from .routers import auth, products, users, orders, stats
-from .middlewares.request_logger import RequestLoggerMiddleware
+from app.models import models  # ensure models imported for metadata
+from app.routers import auth, products, users, orders, stats
+from app.middlewares.request_logger import RequestLoggerMiddleware
 import os
 
 
