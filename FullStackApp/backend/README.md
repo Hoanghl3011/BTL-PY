@@ -1,0 +1,1 @@
+This folder contains the backend (Python/FastAPI) code, migrated from BTL_IS320_N6_Admin/app.
